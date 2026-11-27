@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="XuperDown download X logo">
+  <defs>
+    <linearGradient id="xd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131a2a" />
+      <stop offset="100%" stop-color="#0b0f19" />
+    </linearGradient>
+    <linearGradient id="xd-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="xd-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#xd-bg)" stroke="#283552" stroke-width="2.5" />
+
+  
+  <path d="M16 14h8.5L32 24.5 39.5 14H48L36.5 29.5 48 42h-8.8L32 32.5 24.8 42H16l11.5-12.5L16 14z" fill="url(#xd-blue)" />
+
+  
+  <path d="M21 45l11 10 11-10h-6.5v-5h-9v5H21z" fill="url(#xd-green)" />
+</svg>

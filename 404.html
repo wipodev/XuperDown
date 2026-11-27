@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f19" />
+  <title>XuperDown</title>
+  <script>
+    // Preserve clean 6-digit path before redirecting GitHub Pages 404 to SPA root
+    (function () {
+      try {
+        var match = window.location.pathname.match(/^\/(\d{6})\/?$/);
+        if (match && match[1]) {
+          sessionStorage.setItem("xuperdown_redirect_path", "/" + match[1]);
+        }
+      } catch (e) {
+        // Ignore storage restrictions and still redirect cleanly to root
+      }
+      window.location.replace("/");
+    })();
+  </script>
+</head>
+
+<body style="background-color: #0b0f19; margin: 0;">
+</body>
+
+</html>
